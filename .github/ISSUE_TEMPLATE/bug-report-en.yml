@@ -1,0 +1,99 @@
+{
+  "name": "Report a bug (English)",
+  "description": "Report a problem in Ultra Zenith Player. Do not include subscription details or access keys.",
+  "title": "[Bug]: ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "**This issue is public.** Do not include subscription usernames, passwords, provider URLs, API keys, transfer QR codes, or private logs. Remove all sensitive information from any images."
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "platform",
+      "attributes": {
+        "label": "Platform",
+        "options": [
+          "Android / Google TV",
+          "Android phone / tablet",
+          "LG webOS",
+          "Samsung Tizen",
+          "iOS",
+          "Other"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "device",
+      "attributes": {
+        "label": "Device model",
+        "description": "Model name only, not serial numbers."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "App version",
+        "description": "Shown in Settings."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "problem",
+      "attributes": {
+        "label": "Problem description",
+        "description": "What happened, and what did you expect?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "placeholder": "1. Open...\n2. Select...\n3. Observe the error..."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "images",
+      "attributes": {
+        "label": "Screenshot or extra context (optional)",
+        "description": "Attach a screenshot only after removing all subscription details, keys and QR codes."
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "privacy",
+      "attributes": {
+        "label": "Privacy",
+        "options": [
+          {
+            "label": "I understand this issue is public and have removed subscription details, keys and personal information.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

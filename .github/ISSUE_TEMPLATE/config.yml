@@ -1,0 +1,10 @@
+{
+  "blank_issues_enabled": false,
+  "contact_links": [
+    {
+      "name": "Security & privacy / الأمان والخصوصية",
+      "url": "https://github.com/uzzenith-dev/ultra-zenith-player/blob/main/docs/SECURITY.md",
+      "about": "Do not post sensitive security details publicly. / لا تنشر التفاصيل الأمنية الحساسة في البلاغات العامة."
+    }
+  ]
+}

@@ -149,7 +149,7 @@ Official project website: [Ultra Zenith Player](https://uzzenith-dev.github.io/u
 
 ## Support and feedback
 
-Read the [known issues](docs/KNOWN-ISSUES.md) and [tested-device report](docs/TESTED-DEVICES.md) first. When official issue reporting becomes available, provide your platform, app version and reproducible steps. Do not share subscription details or credentials. For sensitive concerns, see [security guidance](docs/SECURITY.md).
+Read the [known issues](docs/KNOWN-ISSUES.md) and [tested-device report](docs/TESTED-DEVICES.md) first. [Report a problem](https://github.com/uzzenith-dev/ultra-zenith-player/issues/new/choose) using the Arabic or English issue form. Sign in to GitHub, provide your platform, device model, app version and reproducible steps, then submit. The report is public. Do not share subscription details or credentials. For sensitive concerns, see [security guidance](docs/SECURITY.md).
 
 ## Attribution
 
