@@ -2,7 +2,7 @@
 <h1 align="center">Ultra Zenith Player</h1>
 <p align="center"><strong>Free media player; may include nonintrusive Google ads in the future.</strong></p>
 <p align="center">AI tools were used as an additional reference when researching solutions to some technical issues.</p>
-<p align="center"><a href="README.ar.md">العربية</a> · English</p>
+<p align="center"><a href="https://github.com/uzzenith-dev/ultra-zenith-player-ar">العربية</a> · English</p>
 <p align="center"><strong>Download 6-hour Android Trial APK — Coming soon</strong><br>Not available yet</p>
 <p align="center"><a href="#website">Website</a> · <a href="#download">Download</a> · <a href="#playlist">Add your own playlist</a> · <a href="#features">Features</a> · <a href="#metadata">Metadata</a> · <a href="docs/TESTED-DEVICES.md">Tested Devices</a> · <a href="docs/CHANGELOG.md">Changelog</a> · <a href="docs/KNOWN-ISSUES.md">Known Issues</a> · <a href="#roadmap">Roadmap</a> · <a href="#support">Support</a></p>
 Ultra Zenith is an independently developed media player designed for comfortable browsing and playback on phones, tablets and televisions. It brings a consistent interface to different screen sizes while adapting playback and navigation to each platform.
