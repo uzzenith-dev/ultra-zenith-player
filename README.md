@@ -87,14 +87,14 @@ Use HTTPS where your provider supports it; plain HTTP can transmit account infor
 
 ## Screenshots and walkthrough
 
-Approved screenshots will be published with the official project website. Images will use fictional demonstration content, not private subscriptions or accounts.
+Approved screenshots are available on the official project website. They use fictional demonstration content, not private subscriptions or accounts.
 
-**Local website previews — original application UI rendered from source in a fictional test environment, not evidence of physical-device operation.**
+**Website previews — original application UI rendered from source in a fictional test environment, not evidence of physical-device operation.**
 
 <p align="center"><img src="assets/site-preview-en.png" width="720" alt="Source-rendered desktop website preview with fictional data"><br>Desktop website preview</p>
 <p align="center"><img src="assets/site-preview-mobile-ar.png" width="260" alt="Source-rendered mobile website preview with fictional data"><br>Mobile website preview (Arabic)</p>
 
-[View the planned project website](https://uzzenith-dev.github.io/ultra-zenith-player/) (not published or verified live yet).
+[Explore the official website and screenshot gallery](https://uzzenith-dev.github.io/ultra-zenith-player/).
 
 ## Testing and release notes
 
@@ -122,7 +122,7 @@ The project is developed under its owner's supervision and review. AI tools were
 
 ## Official website
 
-Official project website (planned, not yet confirmed live): [Ultra Zenith Player](https://uzzenith-dev.github.io/ultra-zenith-player/)
+Official project website: [Ultra Zenith Player](https://uzzenith-dev.github.io/ultra-zenith-player/)
 
 <a id="roadmap"></a>
 
