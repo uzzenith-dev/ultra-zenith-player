@@ -92,7 +92,7 @@ Approved screenshots are available on the official project website. They use fic
 **Website previews — original application UI rendered from source in a fictional test environment, not evidence of physical-device operation.**
 
 <p align="center"><img src="assets/site-preview-en.png" width="720" alt="Source-rendered desktop website preview with fictional data"><br>Desktop website preview</p>
-<p align="center"><img src="assets/site-preview-mobile-ar.png" width="260" alt="Source-rendered mobile website preview with fictional data"><br>Mobile website preview (Arabic)</p>
+<p align="center"><img src="assets/site-preview-mobile-en.png" width="260" alt="Source-rendered mobile website preview with fictional data"><br>Mobile website preview</p>
 
 [Explore the official website and screenshot gallery](https://uzzenith-dev.github.io/ultra-zenith-player/).
 

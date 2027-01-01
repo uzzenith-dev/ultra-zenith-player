@@ -1,6 +1,8 @@
+<div dir="rtl" align="right">
+
 # سجل التغييرات
 
-[English](CHANGELOG.md) · [نظرة عامة](../README.ar.md)
+<p dir="rtl" align="right"><a href="CHANGELOG.md">English</a> · <a href="../README.ar.md">نظرة عامة</a></p>
 
 ## إصدار غير منشور — التطوير والتحقق
 
@@ -25,3 +27,4 @@
 
 يصف هذا السجل أعمال التطوير ونطاق التحقق، ولا يمثل إعلانًا عن توفر ملف تثبيت للعامة.
 
+</div>

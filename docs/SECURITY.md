@@ -10,6 +10,10 @@ The public repository contains documentation and approved demonstration assets o
 
 Use only lawful sources you are entitled to access. The player does not provide subscriptions or media content. Planned release protections include signed packages, code obfuscation where supported, encryption of sensitive app data, and secure trial activation. Implementation and verification remain pending. These measures reduce exposure but cannot guarantee tamper-proof software. Security measures and privacy information will be reviewed and documented for the official release.
 
+<a id="arabic-security"></a>
+
+<div dir="rtl" align="right">
+
 ## الإبلاغ عن مشكلة أمنية
 
 لا تنشر بيانات الحسابات أو روابط الاشتراكات أو مفاتيح الوصول أو السجلات الخاصة أو تفاصيل استغلال الثغرات في البلاغات العامة. استخدم قناة البلاغات الخاصة عند تفعيلها في المستودع الرسمي، وفي حال عدم توفرها انتظر إعلان وسيلة الاتصال الرسمية.
@@ -18,4 +22,4 @@ Use only lawful sources you are entitled to access. The player does not provide 
 
 استخدم المصادر المشروعة التي تملك حق الوصول إليها. لا يوفر التطبيق اشتراكات أو محتوى، وتشمل الحماية المخطط لها توقيع الإصدارات، وتمويه الشفرة حيث تدعم المنصة ذلك، وتشفير البيانات الحساسة، وتأمين تفعيل النسخة التجريبية. ولا تزال هذه التدابير خاضعة للتطبيق والتحقق، وهي لا تضمن حماية مطلقة من العبث. ستُراجع إجراءات الأمان ومعلومات الخصوصية وتُوثّق مع الإصدار الرسمي.
 
-
+</div>
