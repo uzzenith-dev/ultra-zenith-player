@@ -21,11 +21,22 @@ Ultra Zenith is an independently developed media player designed for comfortable
 - Choose available audio and subtitle tracks, and adjust subtitle presentation where supported by the playback platform.
 - Configure supported live stream formats such as MPEG-TS and HLS.
 - Enrich matching movie and series information using TMDB; unavailable or uncertain data is not invented.
-- Transfer supported subscription information between compatible devices through the provided transfer workflow.
+- Transfer supported subscriptions locally via QR between compatible devices connected to the same local network.
 - Arabic and English interface support, with responsive layouts for phone, tablet and TV.
+- Electronic program guide (EPG) from the provider, with an optional XMLTV URL per subscription where supported.
 - In-app help and guidance.
 
 Feature availability varies with device, operating system, media format and source capabilities. Some functions remain under validation and are not a release guarantee.
+
+<a id="local-transfer"></a>
+
+## Local subscription transfer via QR
+
+Subscription transfer takes place only inside the app and over the same local network. Internet-based subscription transfer is not available. This approach protects subscription privacy, avoids reliance on external relay servers and reduces failures caused by external services. QR codes are not intended for entering subscription details on the website.
+
+Choose Send or Receive on compatible devices, review and approve the transfer, and wait for confirmation of successful import. Profile names are preserved where possible; duplicate subscriptions are not added, and a different subscription with a conflicting name is assigned a unique name after review. Sending and receiving depend on platform support; Samsung sending is not currently available. Physical cross-device compatibility remains under validation.
+
+This restriction applies only to transferring subscriptions, not streaming, TMDB or translation services.
 
 <a id="metadata"></a>
 

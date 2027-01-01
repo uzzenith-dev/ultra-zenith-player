@@ -9,7 +9,7 @@
 - Remote and touch navigation, focus behavior, profile and subscription management.
 - Media metadata matching and localization, including title cleanup and availability-aware image and trailer selection.
 - Subtitle/audio track presentation, playback settings and watch-progress behavior.
-- In-app guidance, QR-based transfer workflows and clearer error communication.
+- In-app guidance, local-only QR subscription transfer, confirmed import, duplicate prevention, unique profile names when different subscriptions conflict, and clearer error communication.
 
 ### Tested or improved
 - MPEG-TS playback, transition and recovery scenarios.
@@ -20,7 +20,7 @@
 ### In progress
 - HLS return-to-channel reliability for affected sources and platforms.
 - LG embedded subtitle compatibility.
-- Broader device and media-format coverage, secure transfer validation and final release signing.
+- Broader device and media-format coverage, physical cross-device validation of local transfer and final release signing.
 - Samsung Tizen and planned iOS availability.
 
 These entries describe development work and verified test scope; they are not public release notes for an available installation package.
