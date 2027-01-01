@@ -3,7 +3,7 @@
 <p align="center"><strong>Free media player for planned mobile and TV editions; may include nonintrusive Google ads in the future.</strong></p>
 <p align="center">AI tools were used as an additional reference when researching solutions to some technical issues.</p>
 <p align="center"><a href="https://github.com/uzzenith-dev/ultra-zenith-player-ar">العربية</a> · English</p>
-<p align="center"><strong>Download 6-hour Android Trial APK — Coming soon</strong><br>Not available yet</p>
+<p align="center"><strong>Android download — Coming soon</strong><br>Not available yet</p>
 <p align="center"><strong>Windows x64 · Microsoft Store — Coming soon</strong><br>Not available yet</p>
 <p align="center"><a href="#website">Website</a> · <a href="#download">Download</a> · <a href="#playlist">Add your own playlist</a> · <a href="#features">Features</a> · <a href="#metadata">Metadata</a> · <a href="docs/TESTED-DEVICES.md">Tested Devices</a> · <a href="docs/CHANGELOG.md">Changelog</a> · <a href="docs/KNOWN-ISSUES.md">Known Issues</a> · <a href="#roadmap">Roadmap</a> · <a href="#support">Support</a></p>
 Ultra Zenith is an independently developed media player designed for comfortable browsing and playback on phones, tablets and televisions, with a Windows desktop edition in development. It brings a consistent interface to different screen sizes while adapting playback and navigation to each platform.
@@ -71,11 +71,11 @@ The Windows x64 desktop edition is planned without ads, with a one-day trial and
 
 <a id="download"></a>
 
-## Download — Android trial coming soon
+## Download — Android coming soon
 
-**Download Trial (not available yet)**
+**Download Android (not available yet)**
 
-A separate Android trial APK is planned, with six hours of trial access measured from the first activation. The download will be enabled only after the protected trial build is signed and its activation, playback and expiry behavior are validated. It is not currently available.
+The Android APK download will be enabled only after the protected release build is signed and playback is validated. It is not currently available.
 
 ### Android build targets
 
@@ -83,9 +83,9 @@ The inspected Android test APK identifies a minimum SDK of 24 (Android 7.0) and 
 
 > **Compatibility notice:** Full compatibility with every device and operating system version is not guaranteed, and playback experience may vary depending on device specifications and supported codecs.
 
-This is a package-level check, not evidence of playback on every device. The public signed trial has not been released, and separate architecture-specific downloads are not promised.
+This is a package-level check, not evidence of playback on every device. The signed public Android version is not available yet, and separate architecture-specific downloads are not promised.
 
-| Architecture | Package evidence | Public trial download |
+| Architecture | Package evidence | Public Android download |
 |---|---|---|
 | arm64-v8a (64-bit ARM) | Included in inspected test APK | Coming soon |
 | armeabi-v7a (32-bit ARM) | Included in inspected test APK | Coming soon |
@@ -128,7 +128,7 @@ Testing is reported by actual scenario, not as a promise of universal compatibil
 
 ## Availability and pricing
 
-The planned mobile and TV editions are intended to be free; nonintrusive advertising may be considered in the future, subject to separate review. A separate ad-free Windows edition is planned as described above. Planned release protections include signed builds, code obfuscation where supported, encryption of sensitive application data, and secure trial activation. These controls remain subject to implementation and verification; no client application can be guaranteed tamper-proof. The app does not include channels, subscriptions, movies, series, or a streaming service. Users must provide their own lawful media sources and comply with the relevant terms and rights.
+The planned mobile and TV editions are intended to be free; nonintrusive advertising may be considered in the future, subject to separate review. A separate ad-free Windows edition is planned as described above. Planned release protections include signed builds, code obfuscation where supported, and encryption of sensitive application data. These controls remain subject to implementation and verification; no client application can be guaranteed tamper-proof. The app does not include channels, subscriptions, movies, series, or a streaming service. Users must provide their own lawful media sources and comply with the relevant terms and rights.
 
 ## Development
 
@@ -149,7 +149,7 @@ Official project website: [Ultra Zenith Player](https://uzzenith-dev.github.io/u
 ## Roadmap
 
 - Complete Android playback and interface validation; resume LG and Samsung validation later.
-- Prepare the signed and protected six-hour Android trial, including secure first activation and expiration tests.
+- Prepare the signed and protected Android release, including playback validation.
 - Prepare store submissions for Android / Google TV, LG webOS and Samsung Tizen, subject to their respective review processes.
 - Develop and validate iOS support, then prepare its store submission.
 - Complete Windows x64 UI and playback validation, prepare the Microsoft Store submission, and verify the planned trial and purchase flow before release.
