@@ -1,0 +1,512 @@
+{
+  "ar": [
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "زيد، انظر إلى البركة.",
+      "scene": 1,
+      "character": "Salma"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "قمران… وفي السماء قمر واحد.",
+      "scene": 1,
+      "character": "Zayd"
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "هذا مفتاح أبي.",
+      "scene": 2,
+      "character": "Zayd"
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "text": "فلماذا يفتح قفلي أنا؟",
+      "scene": 2,
+      "character": "Salma"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "text": "الأرشيف! أسمع صوتها.",
+      "scene": 3,
+      "character": "Salma"
+    },
+    {
+      "start": 39.0,
+      "end": 42.0,
+      "text": "سلمى، الأرض تنهار! اقفزي!",
+      "scene": 3,
+      "character": "Zayd"
+    },
+    {
+      "start": 47.0,
+      "end": 50.0,
+      "text": "ثلاث تأرجحات، ثم نركض.",
+      "scene": 4,
+      "character": "Zayd"
+    },
+    {
+      "start": 53.0,
+      "end": 56.0,
+      "text": "نسيت الرابعة.",
+      "scene": 4,
+      "character": "Salma"
+    },
+    {
+      "start": 62.0,
+      "end": 66.0,
+      "text": "أعده إليّ. آخر تسجيل لأمي هناك.",
+      "scene": 5,
+      "character": "Salma"
+    },
+    {
+      "start": 68.0,
+      "end": 72.0,
+      "text": "وكل الأفلام التي صوّرها أبي أيضًا.",
+      "scene": 5,
+      "character": "Zayd"
+    },
+    {
+      "start": 77.0,
+      "end": 80.0,
+      "text": "مفتاح واحد. سيدخل أحدنا فقط.",
+      "scene": 6,
+      "character": "Zayd"
+    },
+    {
+      "start": 83.0,
+      "end": 86.0,
+      "text": "ومن قال لك ذلك؟",
+      "scene": 6,
+      "character": "Salma"
+    },
+    {
+      "start": 92.0,
+      "end": 95.0,
+      "text": "ذلك الظلّ… يتحرك حين نتحرك.",
+      "scene": 7,
+      "character": "Salma"
+    },
+    {
+      "start": 99.0,
+      "end": 102.0,
+      "text": "إذن كفّي عن ضربي!",
+      "scene": 7,
+      "character": "Zayd"
+    },
+    {
+      "start": 107.0,
+      "end": 110.0,
+      "text": "اتركيني! ستسقطين معي!",
+      "scene": 8,
+      "character": "Zayd"
+    },
+    {
+      "start": 113.0,
+      "end": 117.0,
+      "text": "أبوك هو من صوّر أمي وهي تغنّي.",
+      "scene": 8,
+      "character": "Salma"
+    },
+    {
+      "start": 122.0,
+      "end": 126.0,
+      "text": "لحظة… نحن نبحث عن الليلة نفسها.",
+      "scene": 9,
+      "character": "Zayd"
+    },
+    {
+      "start": 128.0,
+      "end": 131.0,
+      "text": "إذن أعطني يدك.",
+      "scene": 9,
+      "character": "Salma"
+    },
+    {
+      "start": 137.0,
+      "end": 140.0,
+      "text": "سأقيّد الظل. أدِر المفتاح.",
+      "scene": 10,
+      "character": "Salma"
+    },
+    {
+      "start": 142.0,
+      "end": 145.0,
+      "text": "معًا. الآن!",
+      "scene": 10,
+      "character": "Zayd"
+    },
+    {
+      "start": 152.0,
+      "end": 155.0,
+      "text": "ألترا زينيث بلاير… فُتحت البوابة.",
+      "scene": 11,
+      "character": "Zayd"
+    },
+    {
+      "start": 157.0,
+      "end": 161.0,
+      "text": "ها هي. أَعِد المقطع ثانيةً واحدة.",
+      "scene": 11,
+      "character": "Salma"
+    },
+    {
+      "start": 166.0,
+      "end": 170.0,
+      "text": "هذه ضحكة أبي خلف الكاميرا.",
+      "scene": 12,
+      "character": "Zayd"
+    },
+    {
+      "start": 175.0,
+      "end": 179.0,
+      "text": "مكتبتك. على كل شاشة.",
+      "scene": 12,
+      "character": "Salma"
+    }
+  ],
+  "ja": [
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "ザイド、水たまりを見て。",
+      "scene": 1,
+      "character": "Salma"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "月が二つ。空には一つなのに。",
+      "scene": 1,
+      "character": "Zayd"
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "父さんの鍵だ。",
+      "scene": 2,
+      "character": "Zayd"
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "text": "じゃあ、なぜ私の錠に合うの？",
+      "scene": 2,
+      "character": "Salma"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "text": "記録庫だ！ あの声が聞こえる。",
+      "scene": 3,
+      "character": "Salma"
+    },
+    {
+      "start": 39.0,
+      "end": 42.0,
+      "text": "サルマ、足元だ！ 跳べ！",
+      "scene": 3,
+      "character": "Zayd"
+    },
+    {
+      "start": 47.0,
+      "end": 50.0,
+      "text": "三回振れたら走るぞ。",
+      "scene": 4,
+      "character": "Zayd"
+    },
+    {
+      "start": 53.0,
+      "end": 56.0,
+      "text": "四つ目を忘れてるよ。",
+      "scene": 4,
+      "character": "Salma"
+    },
+    {
+      "start": 62.0,
+      "end": 66.0,
+      "text": "返して。母さんの最後の録音があるの。",
+      "scene": 5,
+      "character": "Salma"
+    },
+    {
+      "start": 68.0,
+      "end": 72.0,
+      "text": "父さんの撮った映画も全部あるんだ。",
+      "scene": 5,
+      "character": "Zayd"
+    },
+    {
+      "start": 77.0,
+      "end": 80.0,
+      "text": "鍵は一つ。入れるのは一人だ。",
+      "scene": 6,
+      "character": "Zayd"
+    },
+    {
+      "start": 83.0,
+      "end": 86.0,
+      "text": "誰がそう決めたの？",
+      "scene": 6,
+      "character": "Salma"
+    },
+    {
+      "start": 92.0,
+      "end": 95.0,
+      "text": "あの影、私たちの動きをまねてる。",
+      "scene": 7,
+      "character": "Salma"
+    },
+    {
+      "start": 99.0,
+      "end": 102.0,
+      "text": "なら僕を殴るのはやめろ！",
+      "scene": 7,
+      "character": "Zayd"
+    },
+    {
+      "start": 107.0,
+      "end": 110.0,
+      "text": "手を離せ！ 君まで落ちる！",
+      "scene": 8,
+      "character": "Zayd"
+    },
+    {
+      "start": 113.0,
+      "end": 117.0,
+      "text": "母さんの歌を撮ったのは、君のお父さんだよ。",
+      "scene": 8,
+      "character": "Salma"
+    },
+    {
+      "start": 122.0,
+      "end": 126.0,
+      "text": "待って。同じ夜を探してたんだ。",
+      "scene": 9,
+      "character": "Zayd"
+    },
+    {
+      "start": 128.0,
+      "end": 131.0,
+      "text": "じゃあ、手を貸して。",
+      "scene": 9,
+      "character": "Salma"
+    },
+    {
+      "start": 137.0,
+      "end": 140.0,
+      "text": "影は私が止める。鍵を回して。",
+      "scene": 10,
+      "character": "Salma"
+    },
+    {
+      "start": 142.0,
+      "end": 145.0,
+      "text": "一緒に。今だ！",
+      "scene": 10,
+      "character": "Zayd"
+    },
+    {
+      "start": 152.0,
+      "end": 155.0,
+      "text": "ウルトラゼニス・プレイヤー。開いたぞ。",
+      "scene": 11,
+      "character": "Zayd"
+    },
+    {
+      "start": 157.0,
+      "end": 161.0,
+      "text": "いた。ちょっとだけ戻して。",
+      "scene": 11,
+      "character": "Salma"
+    },
+    {
+      "start": 166.0,
+      "end": 170.0,
+      "text": "カメラの後ろで父さんが笑ってる。",
+      "scene": 12,
+      "character": "Zayd"
+    },
+    {
+      "start": 175.0,
+      "end": 179.0,
+      "text": "あなたのライブラリを、すべての画面に。",
+      "scene": 12,
+      "character": "Salma"
+    }
+  ],
+  "en": [
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "Zayd. Look at the puddle.",
+      "scene": 1,
+      "character": "Salma"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "Two moons. And only one in the sky.",
+      "scene": 1,
+      "character": "Zayd"
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "That's my father's key.",
+      "scene": 2,
+      "character": "Zayd"
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "text": "Then why does it fit my lock?",
+      "scene": 2,
+      "character": "Salma"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "text": "The archive! I can hear her.",
+      "scene": 3,
+      "character": "Salma"
+    },
+    {
+      "start": 39.0,
+      "end": 42.0,
+      "text": "Salma, the floor! Jump!",
+      "scene": 3,
+      "character": "Zayd"
+    },
+    {
+      "start": 47.0,
+      "end": 50.0,
+      "text": "Three swings. Then we run.",
+      "scene": 4,
+      "character": "Zayd"
+    },
+    {
+      "start": 53.0,
+      "end": 56.0,
+      "text": "You missed the fourth.",
+      "scene": 4,
+      "character": "Salma"
+    },
+    {
+      "start": 62.0,
+      "end": 66.0,
+      "text": "Give it back. Mum's last\nrecording is in there.",
+      "scene": 5,
+      "character": "Salma"
+    },
+    {
+      "start": 68.0,
+      "end": 72.0,
+      "text": "So is every film my father made.",
+      "scene": 5,
+      "character": "Zayd"
+    },
+    {
+      "start": 77.0,
+      "end": 80.0,
+      "text": "One key. One of us gets in.",
+      "scene": 6,
+      "character": "Zayd"
+    },
+    {
+      "start": 83.0,
+      "end": 86.0,
+      "text": "Who told you that?",
+      "scene": 6,
+      "character": "Salma"
+    },
+    {
+      "start": 92.0,
+      "end": 95.0,
+      "text": "That shadow… it moves when we do.",
+      "scene": 7,
+      "character": "Salma"
+    },
+    {
+      "start": 99.0,
+      "end": 102.0,
+      "text": "Then stop swinging at me!",
+      "scene": 7,
+      "character": "Zayd"
+    },
+    {
+      "start": 107.0,
+      "end": 110.0,
+      "text": "Let go! You'll fall too!",
+      "scene": 8,
+      "character": "Zayd"
+    },
+    {
+      "start": 113.0,
+      "end": 117.0,
+      "text": "Your father filmed my mother singing.",
+      "scene": 8,
+      "character": "Salma"
+    },
+    {
+      "start": 122.0,
+      "end": 126.0,
+      "text": "Wait. We're looking for the same night.",
+      "scene": 9,
+      "character": "Zayd"
+    },
+    {
+      "start": 128.0,
+      "end": 131.0,
+      "text": "Then give me your hand.",
+      "scene": 9,
+      "character": "Salma"
+    },
+    {
+      "start": 137.0,
+      "end": 140.0,
+      "text": "I'll hold the shadow. You turn the key.",
+      "scene": 10,
+      "character": "Salma"
+    },
+    {
+      "start": 142.0,
+      "end": 145.0,
+      "text": "Together. Now!",
+      "scene": 10,
+      "character": "Zayd"
+    },
+    {
+      "start": 152.0,
+      "end": 155.0,
+      "text": "Ultra Zenith Player. It's open.",
+      "scene": 11,
+      "character": "Zayd"
+    },
+    {
+      "start": 157.0,
+      "end": 161.0,
+      "text": "There she is. Go back a second.",
+      "scene": 11,
+      "character": "Salma"
+    },
+    {
+      "start": 166.0,
+      "end": 170.0,
+      "text": "That's Dad laughing behind the camera.",
+      "scene": 12,
+      "character": "Zayd"
+    },
+    {
+      "start": 175.0,
+      "end": 179.0,
+      "text": "Your media library, on every screen.",
+      "scene": 12,
+      "character": "Salma"
+    }
+  ]
+}
