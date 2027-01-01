@@ -1,11 +1,12 @@
 <p align="center"><img src="assets/zenith-mark.png" alt="Ultra Zenith Player official logo" width="210"></p>
 <h1 align="center">Ultra Zenith Player</h1>
-<p align="center"><strong>Free media player; may include nonintrusive Google ads in the future.</strong></p>
+<p align="center"><strong>Free media player for planned mobile and TV editions; may include nonintrusive Google ads in the future.</strong></p>
 <p align="center">AI tools were used as an additional reference when researching solutions to some technical issues.</p>
 <p align="center"><a href="https://github.com/uzzenith-dev/ultra-zenith-player-ar">العربية</a> · English</p>
 <p align="center"><strong>Download 6-hour Android Trial APK — Coming soon</strong><br>Not available yet</p>
+<p align="center"><strong>Windows x64 · Microsoft Store — Coming soon</strong><br>Not available yet</p>
 <p align="center"><a href="#website">Website</a> · <a href="#download">Download</a> · <a href="#playlist">Add your own playlist</a> · <a href="#features">Features</a> · <a href="#metadata">Metadata</a> · <a href="docs/TESTED-DEVICES.md">Tested Devices</a> · <a href="docs/CHANGELOG.md">Changelog</a> · <a href="docs/KNOWN-ISSUES.md">Known Issues</a> · <a href="#roadmap">Roadmap</a> · <a href="#support">Support</a></p>
-Ultra Zenith is an independently developed media player designed for comfortable browsing and playback on phones, tablets and televisions. It brings a consistent interface to different screen sizes while adapting playback and navigation to each platform.
+Ultra Zenith is an independently developed media player designed for comfortable browsing and playback on phones, tablets and televisions, with a Windows desktop edition in development. It brings a consistent interface to different screen sizes while adapting playback and navigation to each platform.
 
 > **Release status:** In active development and device testing. No official public installer is currently available. An installer will be published only after final validation and signing.
 
@@ -19,6 +20,7 @@ Ultra Zenith is an independently developed media player designed for comfortable
 - Personalize the appearance with five visual themes.
 - Create and edit up to four personal profiles, with confirmation before deletion.
 - Choose available audio and subtitle tracks, and adjust subtitle presentation where supported by the playback platform.
+- The updated subtitle selector is compact and aligned to the player controls, with unchanged subtitle styling and available-track selection. The revised two-screen view uses two equal aspect-fit panes in wide layouts, black bars where needed and independent controls, subject to platform and connection limits.
 - Configure supported live stream formats such as MPEG-TS and HLS.
 - Enrich matching movie and series information using TMDB; unavailable or uncertain data is not invented.
 - Transfer supported subscriptions locally via QR between compatible devices connected to the same local network.
@@ -57,8 +59,15 @@ Neither personal key is mandatory for using the player. Results depend on matchi
 | LG webOS | Coming soon — the release will be available after the embedded subtitle issue is resolved and verified in actual use |
 | Samsung Tizen | Coming soon — approximately 85% complete by project-owner estimate; development is temporarily paused |
 | iOS | Coming soon — planned, not yet released |
+| Windows x64 | Coming soon — desktop edition in development, Microsoft Store release planned |
 
 All platform store releases are planned and subject to completion of development, validation, signing and the applicable store review; no release dates are promised.
+
+### Windows x64 — preliminary validation
+
+The native Windows x64 application has started successfully. Ten of ten preliminary playback checks passed using synthetic local TS, HLS, MP4 and MKV samples with mpv and VLC, including embedded audio and subtitles. These preliminary tests are not proof of provider-stream compatibility or release readiness.
+
+The Windows x64 desktop edition is planned without ads, with a one-day trial and a one-time purchase. Pricing, trial terms, certification and availability remain subject to final approval; it is not currently available for purchase or download.
 
 <a id="download"></a>
 
@@ -100,7 +109,7 @@ Use HTTPS where your provider supports it; plain HTTP can transmit account infor
 
 Approved screenshots are available on the official project website. They use fictional demonstration content, not private subscriptions or accounts.
 
-**Website previews — original application UI rendered from source in a fictional test environment, not evidence of physical-device operation.**
+**Website previews — original application UI rendered from source in a fictional test environment, not evidence of physical-device operation.** Existing gallery images may show an earlier interface revision; Windows screenshots will be added only after approval.
 
 <p align="center"><img src="assets/site-preview-en.png" width="720" alt="Source-rendered desktop website preview with fictional data"><br>Desktop website preview</p>
 <p align="center"><img src="assets/site-preview-mobile-en.png" width="260" alt="Source-rendered mobile website preview with fictional data"><br>Mobile website preview</p>
@@ -119,7 +128,7 @@ Testing is reported by actual scenario, not as a promise of universal compatibil
 
 ## Availability and pricing
 
-Ultra Zenith is intended to be a free player. Nonintrusive advertising may be considered in the future, subject to separate review. Planned release protections include signed builds, code obfuscation where supported, encryption of sensitive application data, and secure trial activation. These controls remain subject to implementation and verification; no client application can be guaranteed tamper-proof. The app does not include channels, subscriptions, movies, series, or a streaming service. Users must provide their own lawful media sources and comply with the relevant terms and rights.
+The planned mobile and TV editions are intended to be free; nonintrusive advertising may be considered in the future, subject to separate review. A separate ad-free Windows edition is planned as described above. Planned release protections include signed builds, code obfuscation where supported, encryption of sensitive application data, and secure trial activation. These controls remain subject to implementation and verification; no client application can be guaranteed tamper-proof. The app does not include channels, subscriptions, movies, series, or a streaming service. Users must provide their own lawful media sources and comply with the relevant terms and rights.
 
 ## Development
 
@@ -143,6 +152,7 @@ Official project website: [Ultra Zenith Player](https://uzzenith-dev.github.io/u
 - Prepare the signed and protected six-hour Android trial, including secure first activation and expiration tests.
 - Prepare store submissions for Android / Google TV, LG webOS and Samsung Tizen, subject to their respective review processes.
 - Develop and validate iOS support, then prepare its store submission.
+- Complete Windows x64 UI and playback validation, prepare the Microsoft Store submission, and verify the planned trial and purchase flow before release.
 - Publish approved screenshots, release notes and official download links only as each milestone is ready.
 
 <a id="support"></a>
